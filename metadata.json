@@ -1,0 +1,5 @@
+{
+  "name": "CareerAI - Intelligent Career Assistant",
+  "description": "An AI-powered career assistant that analyzes resumes, detects skill gaps, flags scam jobs, and provides personalized job recommendations.",
+  "requestFramePermissions": []
+}
